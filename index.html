@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotina de treino</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Rotina de treino</h1>
+  <p>Registre data, carga e repetições em cada exercício.</p>
+</header>
+<main>
+  <section><h2>Equipamentos principais</h2><div class="grid" id="equipment"></div></section>
+  <section><h2>Treinos</h2><div id="workouts"></div></section>
+  <section>
+    <h2>Histórico</h2>
+    <div class="actions">
+      <button id="exportBtn" type="button">Exportar backup</button>
+      <label class="importLabel">Importar backup<input id="importInput" type="file" accept="application/json" hidden></label>
+      <button id="clearBtn" type="button">Apagar histórico</button>
+    </div>
+    <div id="history"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
